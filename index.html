@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mosin | Video Editor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body{
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:#0b0614;
+      color:white;
+    }
+    header{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#1a0b3d,#0b0614);
+      animation:fade 1.2s ease;
+      padding:40px 20px;
+    }
+    @keyframes fade{
+      from{opacity:0;transform:translateY(30px)}
+      to{opacity:1;transform:none}
+    }
+    h1{color:#9f7aea;font-size:42px;margin-bottom:10px}
+    h2{color:#c4b5fd}
+    p{color:#ccc;max-width:800px}section{padding:70px 20px;max-width:1100px;margin:auto}
+.card{
+  background:#140a24;
+  padding:20px;
+  border-radius:16px;
+  margin-bottom:20px;
+}
+
+.video-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.video-card{
+  background:#140a24;
+  border-radius:16px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:0.3s;
+}
+.video-card:hover{transform:scale(1.03)}
+.video-card img{width:100%;display:block}
+.video-card h3{padding:12px;font-size:16px}
+
+footer{
+  background:#0b0614;
+  border-top:1px solid #2a1b4d;
+  padding:30px 20px;
+  text-align:center;
+}
+.socials a{
+  margin:0 10px;
+  color:#9f7aea;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Welcome to My Website</h1>
+  <h2>Mosin | Anime & Video Editor</h2>
+  <p>I turn anime scenes and moments into powerful, high-energy edits.</p>
+</header><section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      My name is Mosin. I am a video editor with more than 2 years of experience.
+      I mainly create anime edits, but I can also edit gaming videos, vlogs, and YouTube long-form videos.
+      I use CapCut and Alight Motion for editing.
+    </p>
+  </div>
+</section><section>
+  <h2>My Video Edits</h2>
+  <div class="video-grid">
+    <a class="video-card" href="https://www.instagram.com/reel/DUCrLmfEfwH/" target="_blank">
+      <img src="https://via.placeholder.com/400x250?text=Gojo+Edit" alt="Gojo Edit">
+      <h3>Gojo Edit – Jujutsu Kaisen</h3>
+    </a>
+    <a class="video-card" href="https://www.instagram.com/reel/DT7p40HkRLb/" target="_blank">
+      <img src="https://via.placeholder.com/400x250?text=Gojo+Edit+2" alt="Gojo Edit 2">
+      <h3>Gojo Edit – Jujutsu Kaisen</h3>
+    </a>
+    <a class="video-card" href="https://www.instagram.com/reel/DUA5TLvkays/" target="_blank">
+      <img src="https://via.placeholder.com/400x250?text=Gyutaro+Edit" alt="Gyutaro Edit">
+      <h3>Gyutaro Edit – Demon Slayer</h3>
+    </a>
+    <a class="video-card" href="https://www.instagram.com/reel/DT-INR_kZYs/" target="_blank">
+      <img src="https://via.placeholder.com/400x250?text=Sukuna+Edit" alt="Sukuna Edit">
+      <h3>Sukuna Edit – Jujutsu Kaisen</h3>
+    </a>
+  </div>
+</section><footer>
+  <div class="socials">
+    <a href="https://www.instagram.com/animeverse_m89" target="_blank">Instagram</a>
+    <a href="https://youtube.com/@animeverse-m89" target="_blank">YouTube</a>
+  </div>
+  <p>Email: kmosen11@gmail.com</p>
+  <p>Phone: 7073920700</p>
+  <p>© 2026 Mosin | Video Editor</p>
+</footer></body>
+</html>
